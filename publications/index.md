@@ -1,7 +1,7 @@
 ---
 title: Publications
 nav:
-  order: 6
+  order: 3
   tooltip: Published works
 ---
 
