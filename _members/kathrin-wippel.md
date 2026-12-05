@@ -1,6 +1,6 @@
 ---
 name: Kathrin Wippel
-image: images/photo.jpg
+image: images/profile_pic.jpg
 role: principal-investigator
 affiliation: University of Amsterdam
 aliases:
