@@ -5,6 +5,6 @@
 
   # kathywippel's Website
 
-  Visit **[website URL](#)** 🚀
+  Visit **[kathywippel.github.io/Wippel_Lab_UvA](https://kathywippel.github.io/Wippel_Lab_UvA)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
