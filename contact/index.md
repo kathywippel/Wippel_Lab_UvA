@@ -10,10 +10,9 @@ nav:
 You can find us on the Science Park campus of the University of Amsterdam, in the South East of the city. 
 
 
-Visiting address:
-
-Science Park 904
-1098 XH Amsterdam
+Visiting address: 
+Science Park 904, 
+1098 XH Amsterdam, 
 The Netherlands
 
 
