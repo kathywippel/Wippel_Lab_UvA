@@ -18,9 +18,13 @@ We are part of the Plant Hormone Biology chair group at the Swammerdam Institute
 
 {% include section.html background="images/background.jpg" dark=true %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Previous members:
+
+Annick Tibboel (BSc student), 
+Julian van Borkulo (BSc student), 
+Michel Schulz (technician), 
+Ids Hartman (MSc student), 
+Lola Bedmar Correa (MSc student)
 
 {% include section.html %}
 
