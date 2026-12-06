@@ -7,9 +7,15 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+You can find us on the Science Park campus of the University of Amsterdam, in the South East of the city. 
+
+
+Visiting address:
+
+Science Park 904
+1098 XH Amsterdam
+The Netherlands
+
 
 {%
   include button.html
@@ -27,7 +33,8 @@ nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
   include button.html
   type="address"
   tooltip="Our location on Google Maps for easy navigation"
-  link="https://www.google.com/maps"
+  link="https://www.google.com/maps/place/Science+Park+904,+1098+XH+Amsterdam,+Netherlands/@52.3549683,4.95
+37058,17z/data=!3m1!4b1!4m6!3m5!1s0x47c609bfdf03213b:0xd76657d01e63469f!8m2!3d52.3549683!4d4.9562861!16s%2Fg%2F11h92nvvvk?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
 %}
 
 {% include section.html %}
